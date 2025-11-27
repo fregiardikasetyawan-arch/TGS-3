@@ -1,0 +1,5 @@
+STRUK PESANAN
+Makanan;mie goreng;10000.0;utama;berat
+Minuman;es teh;5000.0;minuman;dingin
+Diskon;diskon12.12;5000.0;promo0.5
+Total: Rp 28250,00

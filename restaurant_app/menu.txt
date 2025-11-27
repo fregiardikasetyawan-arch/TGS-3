@@ -1,0 +1,2 @@
+Makanan;mie goreng;10000.0;utama;berat
+Minuman;es teh;5000.0;minuman;dingin
